@@ -1,0 +1,10 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "customizations": {
+    "codespaces": {
+      "repositories": {
+        "orgB-ytyt655/yo": { "permissions": { "contents": "read" } }
+      }
+    }
+  }
+}
